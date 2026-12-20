@@ -25,6 +25,7 @@ Professional portfolio of Hettige Don Nirodha Sandaruwan, a CCSA- and JNCIA-cert
 
 ## Repository
 
-Static HTML, CSS and vanilla JavaScript. The repository is intended for GitHub Pages from the root of `main`. The CV is a public-safe PDF. Customer identities, private contact details and sensitive infrastructure details are excluded from portfolio content.
+Static HTML, CSS and vanilla JavaScript with responsive navigation, accessible project-category filters and an optimized high-resolution WebP portrait. The repository is intended for GitHub Pages from the root of `main`. The CV is a public-safe PDF. Customer identities, private contact details and sensitive infrastructure details are excluded from portfolio content.
 
 Updated 20 December 2026.
+
