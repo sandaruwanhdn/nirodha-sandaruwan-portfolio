@@ -1,51 +1,30 @@
-# Nirodha Sandaruwan — Professional Portfolio
+# Nirodha Sandaruwan | System Engineer
 
-Professional portfolio for **Nirodha Sandaruwan**, currently working as a **System Engineer** with a focus on network security, cloud administration, security operations and enterprise infrastructure.
+Professional portfolio of Hettige Don Nirodha Sandaruwan, a CCSA- and JNCIA-certified System Engineer at The Systems Workshop Pvt Ltd (SAT Group), based in Malé, Maldives.
 
-## Current technical focus
+[Portfolio](https://sandaruwanhdn.github.io/nirodha-sandaruwan-portfolio/) · [LinkedIn](https://www.linkedin.com/in/sandaruwan-hdn/) · [Credly](https://www.credly.com/users/hdn-sandaruwan/badges/credly) · [Public CV](assets/cv/Nirodha_Sandaruwan_CV.pdf)
 
-- Check Point Quantum Security Gateways, Smart-1 Cloud, Gaia and ClusterXL
-- Access Control, NAT, IPS, Threat Prevention and network segmentation
-- Site-to-Site and Remote Access VPN, IPsec, IKEv1/IKEv2 and Azure VPN interoperability
-- Microsoft Azure administration
-- Entra ID and Privileged Identity Management (PIM)
-- Exchange Online and Microsoft 365 licensing
-- Google Workspace administration
-- Google SecOps
-- Elastic Stack basics
-- Vulnerability assessments and VAPT support
-- ManageEngine PAM360
-- ManageEngine ServiceDesk Plus
-- ManageEngine Endpoint Central
-- PDQ
-- VMware ESXi/vSphere
-- Linux and enterprise infrastructure troubleshooting
-- Check Point Skyline, Prometheus and Grafana monitoring
-- CrowdStrike Falcon — currently learning
+## Engineering focus
 
-## Certification & education status
+- Enterprise network security: Check Point Quantum and Spark, Smart-1 Cloud, Gaia, ClusterXL, Juniper SRX, firewall migration, policy administration and upgrades.
+- Connectivity: SD-WAN, SASE, IPsec, remote access VPN, enterprise routing and switching (Cisco, Juniper, Huawei, Dell).
+- Systems and cloud: Linux troubleshooting, filesystems, LVM, snapshots, Windows/AD, Azure, Microsoft 365, Cloudflare and identity.
+- Security operations and endpoint: Google SecOps, Qualys, Harmony, Kaspersky, ManageEngine Endpoint Central and PDQ.
+- Data protection and virtualization: Synology, Veeam, Vinchin, Commvault, VMware ESXi/vSphere, Horizon and AVer.
+- Managed services: PAM360, ServiceDesk Plus, monitoring, diagnostics, TAC/RCA, change planning and asset lifecycle.
 
-- **CCSA R81.20** — Completed
-- **CCSE** — Following / In Progress
-- **HND in Business Management** — Following / In Progress
-- **Microsoft Azure Fundamentals (AZ-900)** — Current certification path
-- **JNCIA-Junos** — Planned
+## Education and credentials
 
-## Portfolio scope
+- BIT (Hons), Information System Security — ESOFT Metro Campus, graduated September 2026.
+- Check Point Certified Security Administrator (CCSA R81) — valid through February 2028.
+- JNCIA-Junos — valid through February 2028.
+- Microsoft Certified: Azure AI Fundamentals (AI-900).
+- Eight active Check Point technical specialist badges as of December 2026.
+- Check Point DemoPoint Rising Star 2025.
+- Additional completed training from Google, Cisco, Fortinet and Coursera; historical credentials and studies are identified separately on the site.
 
-The site highlights professional experience and engineering case studies in firewall operations, secure connectivity, cloud and identity administration, security operations, vulnerability assessment, monitoring, incident response and enterprise IT operations.
+## Repository
 
-Customer names, credentials, IP addresses and sensitive production information are intentionally excluded.
+Static HTML, CSS and vanilla JavaScript. The repository is intended for GitHub Pages from the root of `main`. The CV is a public-safe PDF. Customer identities, private contact details and sensitive infrastructure details are excluded from portfolio content.
 
-## Tech
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- GitHub Pages
-
-## Deployment
-
-This repository is designed to be published with GitHub Pages from the `main` branch.
-
-© Nirodha Sandaruwan
+Updated 20 December 2026.
